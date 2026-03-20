@@ -1,0 +1,150 @@
+{
+  "summary": "Kristen from Premier Kitchen Cabinets contacted Michael regarding his website inquiry about kitchen cabinets. The conversation covered his full kitchen remodel project, kitchen size and layout, cabinet style and color preferences, and budget. The call ended positively with Kristen agreeing to send a calendar link to schedule a design consultation.",
+  "sentiment": "positive",
+  "sentiment_score": 0.88,
+  "call_score": 8,
+  "call_outcome": "follow_up_required",
+  "sales_stage_reached": "Qualification",
+  "agent_performance": {
+    "empathy": 8,
+    "communication_clarity": 9,
+    "problem_resolution": 7,
+    "professionalism": 9,
+    "product_knowledge": 8
+  },
+  "customer_sentiment": {
+    "initial": "positive",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "sales_questions_coverage": {
+    "Q1": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent asked if full remodel or just cabinets; customer confirmed full kitchen remodel with cabinets as the biggest part."
+    },
+    "Q2": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent asked primary home or rental; customer confirmed primary home."
+    },
+    "Q3": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent asked about kitchen size; customer said approximately 12 by 15 feet."
+    },
+    "Q4": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent asked about keeping or changing layout; customer mentioned possibly adding an island."
+    },
+    "Q5": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent asked about cabinet style preferences; customer expressed preference for shaker cabinets."
+    },
+    "Q6": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent asked about color preference; customer said probably white."
+    },
+    "Q7": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent asked about budget range; customer said ten to twelve thousand dollars."
+    },
+    "Q8": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent recommended scheduling a design consultation; customer agreed and a calendar link was promised."
+    },
+    "Q9": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q10": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q11": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q12": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q13": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q14": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q15": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    }
+  },
+  "stage_coverage": {
+    "Discovery": {
+      "questions_asked": 4,
+      "questions_total": 4,
+      "completed": true
+    },
+    "Qualification": {
+      "questions_asked": 4,
+      "questions_total": 4,
+      "completed": true
+    },
+    "Sales": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Objection Handling": {
+      "questions_asked": 0,
+      "questions_total": 3,
+      "completed": false
+    }
+  },
+  "action_items": [
+    "Send calendar link to Michael to schedule design consultation",
+    "Prepare 3D kitchen design based on 12x15 L-shaped layout with potential island addition",
+    "Note customer preference for white shaker cabinets and contrasting island color",
+    "Confirm budget range of $10,000-$12,000 for the design proposal"
+  ],
+  "keywords": [
+    "kitchen remodel",
+    "shaker cabinets",
+    "white cabinets",
+    "kitchen island",
+    "design consultation"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": true,
+    "churn_risk": false
+  },
+  "coaching_notes": "Kristen did an excellent job systematically covering all Discovery and Qualification questions in a natural conversational flow, and effectively used product knowledge to build rapport and excitement around ideas like contrasting island colors. To improve, Kristen could probe for competing quotes and address potential objections around pricing or timelines before closing to further strengthen the consultation booking.",
+  "call_id": "Call-1",
+  "call_duration": 214,
+  "agent_id": null,
+  "agent_name": "Unknown",
+  "direction": "unknown",
+  "created_at": null,
+  "questions_asked_count": 8,
+  "questions_coverage_pct": 53,
+  "transcription_source": "local",
+  "transcript_raw": "Hi, Michael. This is Kristen calling from Premier Kitchen Cabnets. I'm reaching out about the inquiry you submitted on our website regarding kitchen cabinets. Is now still a good time to talk for a few minutes? Yeah, this works. Thanks for calling back. Great, perfect. So just to start off, could you tell me a little bit about the project? Are you planning a full kitchen remodel or are you mainly looking to replace the cabinets? Yeah, we're actually remodeling the whole kitchen. The cabinets are probably the biggest part of it, though. Got it. Okay, that makes sense. And is this for your primary home, or is it maybe a rental property? No, it's our primary home. Perfect. Yeah, that definitely helps because we usually recommend slightly different materials, depending on how the kitchen is being used. Do you happen to know roughly the size of the kitchen? Yeah, it's about around 12 by 15 feet, roughly. Oh, nice. That's actually a really good size kitchen. Do you currently have an L-shaped layout, a U-shaped, or something else? Right now, it's an L-shaped. Okay, got it. And are you planning to keep the same layout, or are you thinking about changing things up a little? Um, I might change it slightly. My wife really wants to add an island. Yeah, that's a very common request lately. Kitchen islands are extremely popular right now because they give you extra storage, and also seating space. Yeah, exactly. That's kind of the main reason we want one. Makes sense. When it comes to cabinet styles, have you seen anything online that you like so far? Maybe shaker cabinets, flat panel, or more traditional raised panel designs? Uh, yeah, I've mostly been looking online, and I keep coming back to shaker cabinets. I think those look pretty good. Great choice, actually. Shaker is probably our most popular cabinet style. It works really well with modern kitchens, and also transitional designs. Yeah, that sounds good. Do you have any color preference yet? Maybe white, gray, navy, or natural wood tones? Hmm, probably white. White shaker cabinets are a classic choice. A lot of homeowners also pair them with a contrasting island color, like navy or gray. It adds a really nice visual balance. Oh, yeah. Actually, that sounds pretty nice. Yeah, it tends to look really sharp. Do you already have a general budget range in mind for the cabinets? Uh, I was hoping to stay somewhere around ten to twelve thousand dollars. That's actually a very reasonable range for a kitchen that size. Okay, good. That's good to know. What I'd recommend as the next step is scheduling a design consultation. One of our designers would review your layout and prepare a 3D kitchen design so you can actually see how everything would look. Yeah, that would definitely help. Perfect. What I'll do is send you a calendar link so you can pick a time that works best for you. Sounds good. Awesome. Michael, it was really nice talking with you today. I'll send that over shortly, and we'll go from there. Great. Thanks again for the call. Bye.",
+  "transcript_formatted": "[Unknown]: Hi, Michael. This is Kristen calling from Premier Kitchen Cabnets. I'm reaching out about the inquiry you submitted on our website regarding kitchen cabinets. Is now still a good time to talk for a few minutes? Yeah, this works. Thanks for calling back. Great, perfect. So just to start off, could you tell me a little bit about the project? Are you planning a full kitchen remodel or are you mainly looking to replace the cabinets? Yeah, we're actually remodeling the whole kitchen. The cabinets are probably the biggest part of it, though. Got it. Okay, that makes sense. And is this for your primary home, or is it maybe a rental property? No, it's our primary home. Perfect. Yeah, that definitely helps because we usually recommend slightly different materials, depending on how the kitchen is being used. Do you happen to know roughly the size of the kitchen? Yeah, it's about around 12 by 15 feet, roughly. Oh, nice. That's actually a really good size kitchen. Do you currently have an L-shaped layout, a U-shaped, or something else? Right now, it's an L-shaped. Okay, got it. And are you planning to keep the same layout, or are you thinking about changing things up a little? Um, I might change it slightly. My wife really wants to add an island. Yeah, that's a very common request lately. Kitchen islands are extremely popular right now because they give you extra storage, and also seating space. Yeah, exactly. That's kind of the main reason we want one. Makes sense. When it comes to cabinet styles, have you seen anything online that you like so far? Maybe shaker cabinets, flat panel, or more traditional raised panel designs? Uh, yeah, I've mostly been looking online, and I keep coming back to shaker cabinets. I think those look pretty good. Great choice, actually. Shaker is probably our most popular cabinet style. It works really well with modern kitchens, and also transitional designs. Yeah, that sounds good. Do you have any color preference yet? Maybe white, gray, navy, or natural wood tones? Hmm, probably white. White shaker cabinets are a classic choice. A lot of homeowners also pair them with a contrasting island color, like navy or gray. It adds a really nice visual balance. Oh, yeah. Actually, that sounds pretty nice. Yeah, it tends to look really sharp. Do you already have a general budget range in mind for the cabinets? Uh, I was hoping to stay somewhere around ten to twelve thousand dollars. That's actually a very reasonable range for a kitchen that size. Okay, good. That's good to know. What I'd recommend as the next step is scheduling a design consultation. One of our designers would review your layout and prepare a 3D kitchen design so you can actually see how everything would look. Yeah, that would definitely help. Perfect. What I'll do is send you a calendar link so you can pick a time that works best for you. Sounds good. Awesome. Michael, it was really nice talking with you today. I'll send that over shortly, and we'll go from there. Great. Thanks again for the call. Bye."
+}

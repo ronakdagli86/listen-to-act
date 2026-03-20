@@ -1,0 +1,50 @@
+{
+  "summary": "The customer called to check on the status of back-ordered items (item #7250) associated with their account ending in 82222. The agent confirmed two expected stock dates of April 3 and April 17, both pending any delays. The customer was satisfied with the information and was advised to call back before April 3 to confirm shipment.",
+  "sentiment": "positive",
+  "sentiment_score": 0.75,
+  "call_score": 6,
+  "call_outcome": "resolved",
+  "agent_performance": {
+    "empathy": 6,
+    "communication_clarity": 6,
+    "problem_resolution": 7,
+    "professionalism": 6,
+    "product_knowledge": 7
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Customer to call back before April 3 to confirm shipment of item #7250",
+    "Monitor April 3 and April 17 stock dates for any delays and notify customer if changes occur"
+  ],
+  "keywords": [
+    "back order",
+    "item 7250",
+    "April 3",
+    "April 17",
+    "stock date"
+  ],
+  "topics_discussed": [
+    "Back-ordered item status inquiry",
+    "Expected stock arrival dates",
+    "Follow-up process for shipment confirmation"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "Nica successfully confirmed the stock dates and resolved the customer's inquiry efficiently. To improve, Nica should proactively offer to send a notification or reminder closer to the delivery dates rather than placing the follow-up responsibility solely on the customer.",
+  "call_id": 416487555,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "incoming",
+  "created_at": "2026-03-19T11:45:00.427-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Thank you for calling City Station. My name is Nica. How can I help you? Hi there. I just wanted to check on some back ordered items that we have, on order with you. Uh-huh. Sure. Sure. I'm sorry. You're getting it. Sorry. I meant to have that pulled up, and I forgot. Hold on one second for me. Okay. It's for the let's see. Yours. My words. Okay. It is ending in 82222. I think you let me check here. And I know that they're on order until April, but I just wanted to see if you had a a date that they are scheduled to come in on. Yeah. Their stock date is on April 3, pending any delays for item number 7250. Yes. 7250. Mhmm. Mhmm. Yeah. And are they still tracking to come in April 3, are they still tracking to come in on the third? Yeah. Yeah. That's right. Pending annualized schedule. Okay. Perfect. And then when do you I know that, when we checked people, we're like, will you get another update closer to the date they're supposed to arrive, or do they let you know if there's gonna be any delays or should I just keep checking back with you? Yeah. You can call us back before yeah. You can call us back before April 3 so that you can make sure that we will ship this out on the third or on On the third. That is Friday. Right? On Monday. Yeah. Okay. Or it's Okay. That's fine. I just wanted to make sure that on Monday. Okay. And then you have another shipment of that $72.50 coming in at the like, April 17. Is that correct? Mhmm. Yeah. Mhmm. That's right. Okay. Perfect. I just have some people wanting to make sure, and I said, making sure they're still tracking on time. Mhmm. Okay. No worries. Thank you so much. Thank you so much. Have a good day. Thank you. Bye bye. Bye. Thank you. Bye bye.",
+  "transcript_formatted": "[Agent]: Thank you for calling City Station. My name is Nica. How can I help you?\n[Customer]: Hi there. I just wanted to\n[Customer]: check on some back ordered items that we have, on order with you.\n[Agent]: Uh-huh. Sure.\n[Customer]: Sure. I'm sorry. You're getting it.\n[Customer]: Sorry. I meant to have that pulled up, and I forgot. Hold on one second for me. Okay. It's for the\n[Customer]: let's see. Yours.\n[Customer]: My words.\n[Customer]: Okay. It is\n[Customer]: ending in 82222.\n[Agent]: I think you let me check here.\n[Customer]: And I know that they're on order until April, but I just wanted to see if you had a a date that they are scheduled to come in on.\n[Agent]: Yeah. Their stock date is on April 3, pending any delays for item number 7250.\n[Customer]: Yes. 7250.\n[Customer]: Mhmm.\n[Customer]: Mhmm. Yeah. And are they still tracking to come in April 3, are they still tracking to come in on the third?\n[Agent]: Yeah. Yeah. That's right. Pending annualized schedule.\n[Customer]: Okay. Perfect. And then when do you I know that,\n[Customer]: when we checked people, we're like, will you get another\n[Customer]: update\n[Customer]: closer to the date they're supposed to arrive, or do they let you know if there's gonna be any delays or should I just keep checking back with you?\n[Agent]: Yeah. You can call us\n[Agent]: back before\n[Agent]: yeah. You can call us back before April 3\n[Agent]: so that you can make sure that we will ship this out on the third or\n[Customer]: on On the third. That is Friday. Right? On Monday. Yeah. Okay. Or it's Okay. That's fine. I just wanted to make sure that\n[Customer]: on Monday. Okay. And then you have another shipment of that $72.50\n[Customer]: coming in at the like, April 17. Is that correct?\n[Agent]: Mhmm. Yeah. Mhmm. That's right.\n[Customer]: Okay. Perfect. I just have some people wanting to make sure, and I said, making sure they're still tracking on time.\n[Customer]: Mhmm. Okay. No worries. Thank you so much. Thank you so much. Have a good day. Thank you. Bye bye. Bye.\n[Agent]: Thank you. Bye bye."
+}

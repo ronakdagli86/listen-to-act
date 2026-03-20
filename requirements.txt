@@ -1,0 +1,29 @@
+# ListenToAct — Dependencies
+
+# Core
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# ── Transcription (fully local, zero API cost) ─────────────────────────────
+# Primary: faster-whisper (4x faster than openai-whisper, same accuracy)
+faster-whisper>=1.0.0
+
+# Speaker diarization — identifies Agent vs Customer (needs HF_TOKEN in .env)
+pyannote.audio>=3.1.0
+
+# Fallback transcription (if faster-whisper fails)
+openai-whisper>=20231117
+
+# Audio processing — required by all whisper variants
+# Also install system dependency: brew install ffmpeg
+
+# ── AI Analysis ───────────────────────────────────────────────────────────
+anthropic>=0.34.0
+
+# ── Freshcaller API ────────────────────────────────────────────────────────
+# (uses requests, already listed above)
+
+# ── Dashboard ─────────────────────────────────────────────────────────────
+streamlit>=1.36.0
+pandas>=2.0.0
+plotly>=5.18.0

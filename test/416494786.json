@@ -1,0 +1,50 @@
+{
+  "summary": "This transcript captures only the automated IVR greeting and menu options for Branded Goodies, with no live agent interaction or customer response recorded. No actual conversation, issue, or resolution took place during this call segment.",
+  "sentiment": "neutral",
+  "sentiment_score": 0.5,
+  "call_score": 3,
+  "call_outcome": "unresolved",
+  "agent_performance": {
+    "empathy": 5,
+    "communication_clarity": 7,
+    "problem_resolution": 1,
+    "professionalism": 7,
+    "product_knowledge": 5
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "neutral",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Review if the call was abandoned at the IVR menu or if the recording is incomplete",
+    "Ensure full call transcripts are captured including customer responses and live agent interactions"
+  ],
+  "keywords": [
+    "IVR",
+    "automated menu",
+    "Branded Goodies",
+    "custom merchandise",
+    "branding"
+  ],
+  "topics_discussed": [
+    "IVR greeting",
+    "Call routing options",
+    "Department menu navigation"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "No live agent interaction was present in this transcript to evaluate performance meaningfully. Ensure complete call recordings are submitted for accurate quality analysis and coaching.",
+  "call_id": 416494786,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "outgoing",
+  "created_at": "2026-03-19T12:12:10.832-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Thanks for calling Branded Goodies, your partner in creative branding and custom merchandise. Find your next big idea at brandedgoodies.com. Let's get you connected. To start a new project or brainstorm ideas with our creative team, press 1. To check on an existing order with our workshop, press 2. If you are a vendor or partner looking to connect with our sourcing team, press 3. To make a payment, check on an invoice, or discuss billing, press 4 to connect with our numbers team. For anything else, press 0 to be connected to one of our merch experts.",
+  "transcript_formatted": "[Agent]: Thanks for calling Branded Goodies, your partner in creative branding and custom merchandise.\n[Agent]: Find your next big idea at brandedgoodies.com.\n[Agent]: Let's get you connected. To start a new project or brainstorm ideas with our creative team, press 1. To check on an existing order with our workshop, press 2. If you are a vendor or partner looking to connect with our sourcing team, press 3. To make a payment, check on an invoice, or discuss billing, press 4 to connect with our numbers team. For anything else, press 0 to be connected to one of our merch experts."
+}

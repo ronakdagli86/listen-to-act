@@ -1,0 +1,151 @@
+{
+  "summary": "Daniel from Premier Kitchen Cabinets called Jessica to follow up on her cabinet design consultation request. The conversation covered design preferences including transitional style, open shelving vs. closed cabinets, glass doors, and hardware choices. The call ended positively with Daniel agreeing to prepare two design options for Jessica, though no formal next step or consultation was explicitly booked.",
+  "sentiment": "positive",
+  "sentiment_score": 0.72,
+  "call_score": 6,
+  "call_outcome": "follow_up_required",
+  "sales_stage_reached": "Qualification",
+  "agent_performance": {
+    "empathy": 7,
+    "communication_clarity": 8,
+    "problem_resolution": 6,
+    "professionalism": 8,
+    "product_knowledge": 8
+  },
+  "customer_sentiment": {
+    "initial": "positive",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "sales_questions_coverage": {
+    "Q1": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q2": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q3": {
+      "asked": false,
+      "answered": false,
+      "notes": "Agent mentioned reviewing submitted measurements but did not explicitly ask about kitchen size"
+    },
+    "Q4": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q5": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent asked about modern, traditional, or in-between; customer said modern but not too minimal, settled on transitional"
+    },
+    "Q6": {
+      "asked": false,
+      "answered": true,
+      "notes": "Customer mentioned preference for matte black hardware; white cabinets referenced by agent but not formally chosen by customer"
+    },
+    "Q7": {
+      "asked": false,
+      "answered": false,
+      "notes": "Budget was never discussed"
+    },
+    "Q8": {
+      "asked": false,
+      "answered": false,
+      "notes": "Agent mentioned preparing design options but did not formally schedule a consultation or design review"
+    },
+    "Q9": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q10": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q11": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q12": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q13": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q14": {
+      "asked": false,
+      "answered": false,
+      "notes": "Open shelving and glass doors were discussed but soft-close or organizers were not mentioned"
+    },
+    "Q15": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    }
+  },
+  "stage_coverage": {
+    "Discovery": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Qualification": {
+      "questions_asked": 1,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Sales": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Objection Handling": {
+      "questions_asked": 0,
+      "questions_total": 3,
+      "completed": false
+    }
+  },
+  "action_items": [
+    "Prepare two design options for Jessica: one with open shelving and one fully closed",
+    "Schedule a formal design consultation or review with Jessica",
+    "Ask about budget range before presenting design options",
+    "Clarify whether this is a full kitchen remodel or cabinet replacement only",
+    "Confirm kitchen size and layout details"
+  ],
+  "keywords": [
+    "transitional design",
+    "open shelving",
+    "glass cabinet doors",
+    "matte black hardware",
+    "modern kitchen"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": true,
+    "churn_risk": false
+  },
+  "coaching_notes": "Daniel demonstrated strong product knowledge and kept the conversation engaging by offering helpful tips and alternatives, such as combining open shelves with closed cabinets. However, he missed critical qualification questions around budget, full scope of the project, and failed to formally book a next step or consultation, which leaves the sales process without a firm commitment moving forward.",
+  "call_id": "Call-2",
+  "call_duration": 84,
+  "agent_id": null,
+  "agent_name": "Unknown",
+  "direction": "unknown",
+  "created_at": null,
+  "questions_asked_count": 1,
+  "questions_coverage_pct": 7,
+  "transcription_source": "local",
+  "transcript_raw": "Hi, Jessica. This is Daniel from Premier Kitchen Cabinets. Calling regarding the cabinet design consultation you requested. Hi, Daniel. Yes. Thanks for calling. I reviewed the measurements you submitted. Your kitchen layout looks great for a modern design. That's good to hear. Let me ask a few questions to understand your preferences better. Are you looking for a modern look, traditional, or something in between? Probably modern, but not too minimal. Got it. That would fall under transitional design. Yes, that sounds right. Are you planning upper cabinets across the entire wall or do you want some open shelving? I actually like open shelves. They can look very stylish, but they do require more organization. Yeah, that's the only thing I'm worried about. What many homeowners do is combine both. Upper cabinets on most walls and a small open shelf section for decor. That could work. Are you interested in glass cabinet doors as well? Maybe for a couple cabinets. That's a great choice because it breaks up to solid cabinet look. Exactly. Let's talk about hardware. Do you prefer handles, knobs, or handle list cabinets? Probably handles. Hmm. Brush, nickel, or matte black are the most popular right now. I like matte black. Perfect. That appears really well with white cabinets. Great. I'll prepare two design options, one with open shelves and one fully closed.",
+  "transcript_formatted": "[Unknown]: Hi, Jessica. This is Daniel from Premier Kitchen Cabinets. Calling regarding the cabinet design consultation you requested. Hi, Daniel. Yes. Thanks for calling. I reviewed the measurements you submitted. Your kitchen layout looks great for a modern design. That's good to hear. Let me ask a few questions to understand your preferences better. Are you looking for a modern look, traditional, or something in between? Probably modern, but not too minimal. Got it. That would fall under transitional design. Yes, that sounds right. Are you planning upper cabinets across the entire wall or do you want some open shelving? I actually like open shelves. They can look very stylish, but they do require more organization. Yeah, that's the only thing I'm worried about. What many homeowners do is combine both. Upper cabinets on most walls and a small open shelf section for decor. That could work. Are you interested in glass cabinet doors as well? Maybe for a couple cabinets. That's a great choice because it breaks up to solid cabinet look. Exactly. Let's talk about hardware. Do you prefer handles, knobs, or handle list cabinets? Probably handles. Hmm. Brush, nickel, or matte black are the most popular right now. I like matte black. Perfect. That appears really well with white cabinets. Great. I'll prepare two design options, one with open shelves and one fully closed."
+}

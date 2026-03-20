@@ -1,0 +1,53 @@
+{
+  "summary": "The agent (Avery) called Jan to discuss a first draft design drawing that was modeled after a Gasparilla design for their club. Avery expressed uncertainty about whether the current design complexity was appropriate and agreed to send sketches and a photo of the club front via email so they could reconvene after gathering team input. The call ended with a plan to follow up after reviewing the materials.",
+  "sentiment": "neutral",
+  "sentiment_score": 0.5,
+  "call_score": 6,
+  "call_outcome": "follow_up_required",
+  "agent_performance": {
+    "empathy": 6,
+    "communication_clarity": 5,
+    "problem_resolution": 5,
+    "professionalism": 7,
+    "product_knowledge": 6
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Avery to send design sketches and photo of club front to Jan via email",
+    "Avery to gather input from coworkers on the design",
+    "Avery and Jan to reconvene after reviewing the materials and provide direction to the artist",
+    "Simplify the design concept based on team feedback"
+  ],
+  "keywords": [
+    "design",
+    "Gasparilla",
+    "sketches",
+    "artist",
+    "club"
+  ],
+  "topics_discussed": [
+    "Design draft review",
+    "Design complexity concerns",
+    "Comparison to Gasparilla design",
+    "Next steps and follow-up plan"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "Avery demonstrated good professionalism and proactively sought team input before giving the artist direction, which shows collaborative thinking. However, communication clarity could be improved as the conversation was somewhat disjointed and lacked a clear structured summary of next steps before ending the call.",
+  "call_id": 416465131,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "incoming",
+  "created_at": "2026-03-19T10:17:55.511-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Hey, Jan. How are you? I'm good, Avery. How are you doing? Good. Thanks. I finally have our first draft of a drawing for, the, copying kind of the Gasparilla and design, but I I wanna send it to you. We, the more I'm looking at it, I'm like, I don't know if you guys are gonna be able to do something with this when I look at Gasparilla and how, I wanna say basic it is. Right. But let me send you, the sketches that the, the artist did for us. And then I'm gonna send you a picture of the front of our club. Another teammate and I were discussing. Maybe we need to dumb this way down, and I kinda need your direction. So let me send you some photos in an email, and then we can reconvene. Okay? Perfect. Sounds great. Thank you. Thank you. My coworkers for their input to see kinda what they think about it. That would be great. And that way, I can give the artist some direction. Okay. Thanks, Avery. Okay. I'll send that right now. Thank you. I'll keep it out. Bye bye. Okay. Bye bye. Bye bye.",
+  "transcript_formatted": "[Agent]: Hey, Jan. How are you? I'm good, Avery. How are you doing? Good. Thanks.\n[Agent]: I finally have our first draft of a drawing for,\n[Agent]: the,\n[Agent]: copying kind of the Gasparilla and\n[Agent]: design, but I I wanna send it to you. We,\n[Agent]: the more I'm looking at it, I'm like, I don't know if you guys are gonna be able to do something with this\n[Agent]: when I look at Gasparilla and how,\n[Agent]: I wanna say basic it is. Right.\n[Agent]: But let me send you,\n[Agent]: the sketches that the,\n[Agent]: the artist did for us. And then I'm gonna send you a picture of the front of our club.\n[Agent]: Another teammate and I were discussing. Maybe we need to dumb this way down, and I kinda need your direction.\n[Agent]: So let me send you some photos in an email, and then we can reconvene. Okay? Perfect. Sounds great. Thank you. Thank you.\n[Agent]: My coworkers\n[Agent]: for their input to see kinda what they think about it. That would be great. And that way, I can give the artist some direction. Okay.\n[Agent]: Thanks, Avery.\n[Agent]: Okay. I'll send that right now. Thank you. I'll keep it out. Bye bye. Okay. Bye bye. Bye bye."
+}

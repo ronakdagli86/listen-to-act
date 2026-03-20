@@ -1,0 +1,51 @@
+{
+  "summary": "The agent Kiki called back a customer who had previously missed a call, but reached the customer's voicemail. The agent left a callback message with contact details including a phone number and email address. No actual interaction with the customer took place.",
+  "sentiment": "neutral",
+  "sentiment_score": 0.5,
+  "call_score": 5,
+  "call_outcome": "follow_up_required",
+  "agent_performance": {
+    "empathy": 5,
+    "communication_clarity": 6,
+    "problem_resolution": 4,
+    "professionalism": 6,
+    "product_knowledge": 5
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "neutral",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Customer to call back at (866) 960-5865 or email cs@citystation.com",
+    "Agent to monitor for customer follow-up contact",
+    "Log voicemail left for customer in CRM"
+  ],
+  "keywords": [
+    "missed call",
+    "callback",
+    "voicemail",
+    "contact information",
+    "Sabre Station"
+  ],
+  "topics_discussed": [
+    "Missed call return",
+    "Contact information provided",
+    "Voicemail message left"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "Kiki was professional in returning the missed call promptly and provided clear contact information in the voicemail. The agent could improve by referencing the reason for the original call or personalizing the message to better engage the customer upon callback.",
+  "call_id": 416456647,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "outgoing",
+  "created_at": "2026-03-19T09:40:46.335-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Hi. This is Michelle. Sorry I missed your call. Please leave a message, and I'll be happy to return the call. Thank you. Good morning. This is Kiki calling from Sabre Station. Returning a missed call. If you still need our assistance, kindly call us on (866) 960-5865 or send us an email. And the email address is cs@citystation.com. Thank you, and have a great day.",
+  "transcript_formatted": "[Agent]: Hi. This is Michelle. Sorry I missed your call. Please leave a message, and I'll be happy to return the call. Thank you.\n[Agent]: Good morning. This is Kiki calling from Sabre Station.\n[Agent]: Returning a missed call.\n[Agent]: If you still need our assistance, kindly call us on\n[Agent]: (866)\n[Agent]: 960-5865\n[Agent]: or send us an email. And the email address is cs@citystation.com.\n[Agent]: Thank you, and have a great day."
+}

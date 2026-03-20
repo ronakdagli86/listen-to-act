@@ -1,0 +1,48 @@
+{
+  "summary": "A caller named Lisa Baggett from La Bella Maison called to reach Avery, who was unavailable due to a meeting. Dominique took a message with Lisa's callback number (954) 770-2796 and promised to have Avery return the call after her meeting. The call was a straightforward message-taking interaction with no issues raised.",
+  "sentiment": "neutral",
+  "sentiment_score": 0.5,
+  "call_score": 6,
+  "call_outcome": "follow_up_required",
+  "agent_performance": {
+    "empathy": 6,
+    "communication_clarity": 6,
+    "problem_resolution": 6,
+    "professionalism": 7,
+    "product_knowledge": 5
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Avery to call back Lisa Baggett at La Bella Maison at (954) 770-2796 as soon as she is out of her meeting"
+  ],
+  "keywords": [
+    "callback",
+    "message",
+    "Avery",
+    "Lisa Baggett",
+    "La Bella Maison"
+  ],
+  "topics_discussed": [
+    "Message taking",
+    "Callback request"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "Dominique handled the message-taking professionally and confirmed the callback number clearly. To improve, Dominique could have confirmed the spelling of the caller's name back to the caller and repeated the full phone number for verification before ending the call.",
+  "call_id": 416486112,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "incoming",
+  "created_at": "2026-03-19T11:39:45.664-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Good morning. This is Dominique. How may I help you? Yes. I'm trying to reach Avery. She's currently in a meeting right now. Can I take a message? Yes. Could you have her call Lisa Baggett, b a g g e t t, at La Bella Maison? I sure can. What's a good con And my number is (954) 770-2796. 2796. Okay. I will have her as soon as she get out of her meeting, I'll have her call you back. Thank you. You're welcome. Have a great day. Bye bye. Bye bye.",
+  "transcript_formatted": "[Agent]: Good morning. This is Dominique. How may I help you?\n[Agent]: Yes. I'm trying to reach Avery.\n[Agent]: She's currently in a meeting right now. Can I take a message?\n[Agent]: Yes. Could you have her call Lisa\n[Agent]: Baggett, b a g g e t t, at La Bella Maison?\n[Agent]: I sure can. What's a good con And my number is\n[Agent]: (954)\n[Agent]: 770-2796.\n[Agent]: 2796.\n[Agent]: Okay. I will have her as soon as she get out of her meeting, I'll have her call you back.\n[Agent]: Thank you. You're welcome. Have a great day. Bye bye. Bye bye."
+}

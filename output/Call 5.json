@@ -1,0 +1,155 @@
+{
+  "summary": "Matthew followed up with Laura about a previously sent proposal. Laura had received a competing quote from Home Style Cabinets that was $1,500 cheaper, and Matthew effectively handled the objection by comparing materials, hardware, warranty, and installation quality. The call ended positively with Laura open to a line-by-line review of the competitor quote.",
+  "sentiment": "positive",
+  "sentiment_score": 0.78,
+  "call_score": 7,
+  "call_outcome": "follow_up_required",
+  "sales_stage_reached": "Objection Handling",
+  "agent_performance": {
+    "empathy": 7,
+    "communication_clarity": 9,
+    "problem_resolution": 8,
+    "professionalism": 9,
+    "product_knowledge": 9
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "sales_questions_coverage": {
+    "Q1": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q2": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q3": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q4": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q5": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q6": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q7": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q8": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q9": {
+      "asked": true,
+      "answered": true,
+      "notes": "Matthew asked about thoughts on the proposal indirectly by following up; Laura revealed she had a competing quote."
+    },
+    "Q10": {
+      "asked": false,
+      "answered": true,
+      "notes": "Laura volunteered that she received a quote from Home Style Cabinets that was $1,500 cheaper."
+    },
+    "Q11": {
+      "asked": true,
+      "answered": true,
+      "notes": "Matthew asked what materials the other company offered; Laura said engineered wood."
+    },
+    "Q12": {
+      "asked": true,
+      "answered": true,
+      "notes": "Matthew offered to review the competitor quote line by line and Laura agreed saying 'That would actually help.'"
+    },
+    "Q13": {
+      "asked": false,
+      "answered": true,
+      "notes": "Laura raised the pricing concern herself \u2014 the competitor quote was $1,500 cheaper."
+    },
+    "Q14": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q15": {
+      "asked": false,
+      "answered": false,
+      "notes": "Matthew mentioned delivery/replacement timelines as a value point but did not directly ask Laura about concerns."
+    }
+  },
+  "stage_coverage": {
+    "Discovery": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Qualification": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Sales": {
+      "questions_asked": 2,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Objection Handling": {
+      "questions_asked": 1,
+      "questions_total": 3,
+      "completed": false
+    }
+  },
+  "action_items": [
+    "Schedule a line-by-line competitor quote review with Laura",
+    "Send Laura a written comparison of materials and warranty differences",
+    "Follow up to confirm Laura's decision after the quote review",
+    "Consider booking a design consultation or next formal step"
+  ],
+  "keywords": [
+    "competitor quote",
+    "engineered wood",
+    "plywood",
+    "soft-close",
+    "warranty",
+    "installation",
+    "subcontractors",
+    "Home Style Cabinets",
+    "price difference",
+    "locally manufactured"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": true,
+    "churn_risk": false
+  },
+  "coaching_notes": "Matthew demonstrated excellent product knowledge and handled the price objection professionally by clearly articulating value differences in materials, hardware, warranty, and installation. To improve, Matthew should establish a concrete next step such as scheduling the quote review before ending the call, and explore discovery questions to better understand Laura's full project scope.",
+  "call_id": "Call 5",
+  "call_duration": 127,
+  "agent_id": null,
+  "agent_name": "Unknown",
+  "direction": "unknown",
+  "created_at": null,
+  "questions_asked_count": 3,
+  "questions_coverage_pct": 20,
+  "transcription_source": "local",
+  "transcript_raw": "Hi, Laura. This is Matthew from Premiere Kitchen Cabinets. I just wanted to follow up and see if you had any questions about the proposal we sent. Hi, Matthew. Yeah. Actually, I did get another quote from Home Style Cabinets. Oh, okay. Yeah, that's totally normal. Most homeowners compare two or three companies. Their quote was about $1,500 cheaper. Right. Yeah. I appreciate you sharing that. Do you happen to know what materials they're using? I think it said engineered wood. Hmm. Okay. That's helpful. So one of the big differences is that our cabinets are built with solid plywood cabinet boxes. Oh, really? Yeah. A lot of companies lower their price by using particle board interiors, which are cheaper. I didn't know that. Yeah. It's something most people don't notice in the quote. Another difference is the hardware. We use blum, soft clothes, hinges, and drawer slides, which are kind of the gold standard in the cabinet industry. That sounds higher quality. Yeah, it definitely is. Also, our cabinets are manufactured locally, which helps us maintain better quality control. The other company mentioned theirs are imported. Right. And imported cabinets can sometimes take weeks to replace if something arrives damaged. Oh, wow. With us, if there's any issue, we can replace parts within a few days. That's reassuring. Another big factor is installation. Our installers specialize only in cabinetry. The other company said they use subcontractors. Yeah. And subcontractors sometimes rush jobs because they're working on multiple projects. That makes sense. We also provide a 10-year warranty, which is longer than most cabinet companies. The other quote mentioned five years. Right. So when you compare materials, hardware, warranty, and installation, a lot of homeowners feel the small price difference is worth it. Yeah. I can see that. If you'd like, I could also review the competitor quote with you line by line. That would actually help.",
+  "transcript_formatted": "[Unknown]: Hi, Laura. This is Matthew from Premiere Kitchen Cabinets. I just wanted to follow up and see if you had any questions about the proposal we sent. Hi, Matthew. Yeah. Actually, I did get another quote from Home Style Cabinets. Oh, okay. Yeah, that's totally normal. Most homeowners compare two or three companies. Their quote was about $1,500 cheaper. Right. Yeah. I appreciate you sharing that. Do you happen to know what materials they're using? I think it said engineered wood. Hmm. Okay. That's helpful. So one of the big differences is that our cabinets are built with solid plywood cabinet boxes. Oh, really? Yeah. A lot of companies lower their price by using particle board interiors, which are cheaper. I didn't know that. Yeah. It's something most people don't notice in the quote. Another difference is the hardware. We use blum, soft clothes, hinges, and drawer slides, which are kind of the gold standard in the cabinet industry. That sounds higher quality. Yeah, it definitely is. Also, our cabinets are manufactured locally, which helps us maintain better quality control. The other company mentioned theirs are imported. Right. And imported cabinets can sometimes take weeks to replace if something arrives damaged. Oh, wow. With us, if there's any issue, we can replace parts within a few days. That's reassuring. Another big factor is installation. Our installers specialize only in cabinetry. The other company said they use subcontractors. Yeah. And subcontractors sometimes rush jobs because they're working on multiple projects. That makes sense. We also provide a 10-year warranty, which is longer than most cabinet companies. The other quote mentioned five years. Right. So when you compare materials, hardware, warranty, and installation, a lot of homeowners feel the small price difference is worth it. Yeah. I can see that. If you'd like, I could also review the competitor quote with you line by line. That would actually help."
+}

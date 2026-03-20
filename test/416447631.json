@@ -1,0 +1,50 @@
+{
+  "summary": "The customer called back after receiving a missed call from City Station. The customer had previously experienced an issue with a payment link not working in an email, but resolved it by contacting the office via email and completing the payment. The call was brief and ended positively with no further action required.",
+  "sentiment": "positive",
+  "sentiment_score": 0.8,
+  "call_score": 6,
+  "call_outcome": "resolved",
+  "agent_performance": {
+    "empathy": 6,
+    "communication_clarity": 6,
+    "problem_resolution": 6,
+    "professionalism": 7,
+    "product_knowledge": 5
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Ensure payment links in outgoing emails are functional before sending",
+    "Verify that payment was successfully processed in the system"
+  ],
+  "keywords": [
+    "payment",
+    "email",
+    "link",
+    "City Station",
+    "resolved"
+  ],
+  "topics_discussed": [
+    "Broken payment link in email",
+    "Payment completion via email follow-up",
+    "Return call inquiry"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "The agent was polite and professional in a brief interaction. The agent should take initiative to confirm the payment details and ensure everything is in order rather than simply acknowledging the issue was resolved by the customer.",
+  "call_id": 416447631,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "outgoing",
+  "created_at": "2026-03-19T08:53:42.377-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Hello? Hi. Good morning. This is calling from City Station. How are you? I'm good. How are you? I'm great. Thanks for asking. And I'm, returning a call from this number. May I know how can I help you today? Oh, no. I just got an email that said it had a link where I needed to pay, and there was no link, but I emailed and somebody sent it to me. I called first, and I guess the office was closed. Mhmm. And then I, I went ahead and emailed, and somebody sent me the email, and I took care of the payment. Oh, I see. No worries. All good now. No worries. Thank you so much, okay, for taking care of your time. Thank you. Have a great day.",
+  "transcript_formatted": "[Agent]: Hello?\n[Customer]: Hi. Good morning. This is calling from City Station. How are you? I'm\n[Agent]: good. How are you?\n[Customer]: I'm great. Thanks for asking. And I'm, returning a call from this number. May I know how can I help you today?\n[Agent]: Oh, no. I just got an email that said it had a link\n[Agent]: where I needed to pay, and there was no link,\n[Agent]: but I emailed and somebody sent it to me. I called first, and I guess the office was closed.\n[Agent]: Mhmm. And then I,\n[Agent]: I went ahead and emailed, and somebody sent me the email, and I took care of the payment.\n[Customer]: Oh, I see. No worries. All good now. No worries. Thank you so much, okay, for taking care of your time.\n[Customer]: Thank you. Have a great day."
+}

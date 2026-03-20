@@ -1,0 +1,155 @@
+{
+  "summary": "Andrew followed up with David regarding a kitchen cabinet design proposal sent the previous week. David expressed satisfaction with the layout and island design but is currently comparing quotes from other companies on pricing and materials. The call ended positively with David agreeing to send a competitor quote so Andrew can do a line-by-line comparison, with a follow-up call planned.",
+  "sentiment": "positive",
+  "sentiment_score": 0.78,
+  "call_score": 7,
+  "call_outcome": "follow_up_required",
+  "sales_stage_reached": "Objection Handling",
+  "agent_performance": {
+    "empathy": 8,
+    "communication_clarity": 8,
+    "problem_resolution": 7,
+    "professionalism": 9,
+    "product_knowledge": 8
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "sales_questions_coverage": {
+    "Q1": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q2": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q3": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q4": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q5": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q6": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q7": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q8": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q9": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent asked if David reviewed the design; David confirmed he liked the layout and the island idea and extra storage."
+    },
+    "Q10": {
+      "asked": true,
+      "answered": true,
+      "notes": "David confirmed he is comparing quotes from a couple of other companies."
+    },
+    "Q11": {
+      "asked": true,
+      "answered": true,
+      "notes": "David mentioned one competitor offered a slightly different island layout and one quote mentioned particle board interiors."
+    },
+    "Q12": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent offered to go through the competitor quote line by line; David agreed and said he would send it later today."
+    },
+    "Q13": {
+      "asked": true,
+      "answered": true,
+      "notes": "David indicated he was comparing mostly on pricing and materials; agent addressed the plywood vs particle board distinction."
+    },
+    "Q14": {
+      "asked": false,
+      "answered": false,
+      "notes": "Soft-close hinges and drawer slides were mentioned as included features but not explicitly offered as an upsell."
+    },
+    "Q15": {
+      "asked": false,
+      "answered": false,
+      "notes": "Installation was discussed briefly in the context of pricing differences but not as a direct question about delivery or installation concerns."
+    }
+  },
+  "stage_coverage": {
+    "Discovery": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Qualification": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Sales": {
+      "questions_asked": 4,
+      "questions_total": 4,
+      "completed": true
+    },
+    "Objection Handling": {
+      "questions_asked": 1,
+      "questions_total": 3,
+      "completed": false
+    }
+  },
+  "action_items": [
+    "David to email the competitor quote to Andrew later today",
+    "Andrew to review the competitor quote and schedule a follow-up call to compare line by line",
+    "Andrew to revisit the layout and explore any small adjustments to improve the design",
+    "Andrew to prepare a pricing and materials comparison highlighting plywood vs particle board quality differences"
+  ],
+  "keywords": [
+    "design proposal",
+    "island layout",
+    "competitor quote",
+    "plywood vs particle board",
+    "soft-close",
+    "installation",
+    "pricing comparison",
+    "storage",
+    "kitchen remodel",
+    "follow-up"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": true,
+    "churn_risk": false
+  },
+  "coaching_notes": "Andrew demonstrated strong product knowledge and professionalism by clearly differentiating plywood from particle board and proactively offering a competitor quote review, which built trust and moved the sale forward. To improve, Andrew should attempt to schedule a specific follow-up call time before ending the conversation rather than leaving the next step loosely defined, and should also explore budget range and design consultation scheduling to further qualify the customer.",
+  "call_id": "Call 3",
+  "call_duration": 175,
+  "agent_id": null,
+  "agent_name": "Unknown",
+  "direction": "unknown",
+  "created_at": null,
+  "questions_asked_count": 5,
+  "questions_coverage_pct": 33,
+  "transcription_source": "local",
+  "transcript_raw": "Hi, David. This is Andrew from Premiere Kitchen Cabinets. I just wanted to follow up regarding the cabinet design proposal we sent over last week. Is this still a good time to talk for a few minutes? Yeah, sure, Andrew. I've got a few minutes. Great. I appreciate that. So I just wanted to check in and see if you had a chance to review the design and the quote we sent. Yeah, I did go through it. I actually liked the layout quite a bit. Oh, that's great to hear. Yeah, the island idea and the extra storage looked really good. Perfect. That's exactly what we were trying to achieve with that design. Maximizing storage while keeping the kitchen open? Yeah, I noticed that. Were there any parts of the design you wanted to change or adjust? Not really the design. I think the layout works well. I'm mostly just comparing it with a couple other companies right now. Yeah, that makes complete sense. Kitchen remodeling is a big investment, so comparing options is definitely the right approach. Exactly. How do curiosity are the other companies offering something similar in terms of layout? Pretty similar, actually. One company suggested a slightly different island layout. Okay. Did they change the cabinet placement or just the island size? Mostly the island size and the seating arrangement. Got it. Sometimes designers adjust the island based on walking space and appliance clearance. Yeah, that's what they mentioned. If you'd like, we could also revisit the layout and see if any small adjustments might improve it further. That might be helpful, actually. Sure. We can definitely do that. Were there any other things you were comparing besides layout? Mostly pricing and materials. Right, that's usually the biggest difference between cabinet companies. Yeah. Just to recap, the proposal we sent includes solid plywood cabinet boxes, soft clothes hinges and soft clothes drawer slides. Okay. Some companies lower the cost by using particle board interiors, which are cheaper, but not as durable over time. Yeah, I noticed one quote mentioned particle board. Right, and that might be why their price looks lower. That actually makes sense. Especially in kitchens where humidity and moisture can affect the cabinets over time. Yeah, that's something I was thinking about. Exactly. Another thing I wanted to ask, did the other quotes include installation? One did, the other one didn't. Okay, that can also make the pricing look different. Yeah, the quotes are a little confusing honestly. Yeah, that happens quite often. If you like, we could go through the other quote together and compare it line by line. That might actually help a lot. Yeah, I'm happy to do that. Sometimes there are small details in the materials or hardware that aren't obvious at first. Yeah, I'd appreciate that. Perfect. If you can email me the other quote, I can review it and we can walk through it together. Sure, I can send that later today. That'll be great. And if we find ways to improve the design or adjust pricing options, we can discuss those too. Sounds good. All right, David, I appreciate you taking the time to speak with me today. No problem. Once you send a quote, I'll review it and we can set up a quick call to go through everything. Okay, I'll send it over. Perfect. Thanks again, David. Talk soon.",
+  "transcript_formatted": "[Unknown]: Hi, David. This is Andrew from Premiere Kitchen Cabinets. I just wanted to follow up regarding the cabinet design proposal we sent over last week. Is this still a good time to talk for a few minutes? Yeah, sure, Andrew. I've got a few minutes. Great. I appreciate that. So I just wanted to check in and see if you had a chance to review the design and the quote we sent. Yeah, I did go through it. I actually liked the layout quite a bit. Oh, that's great to hear. Yeah, the island idea and the extra storage looked really good. Perfect. That's exactly what we were trying to achieve with that design. Maximizing storage while keeping the kitchen open? Yeah, I noticed that. Were there any parts of the design you wanted to change or adjust? Not really the design. I think the layout works well. I'm mostly just comparing it with a couple other companies right now. Yeah, that makes complete sense. Kitchen remodeling is a big investment, so comparing options is definitely the right approach. Exactly. How do curiosity are the other companies offering something similar in terms of layout? Pretty similar, actually. One company suggested a slightly different island layout. Okay. Did they change the cabinet placement or just the island size? Mostly the island size and the seating arrangement. Got it. Sometimes designers adjust the island based on walking space and appliance clearance. Yeah, that's what they mentioned. If you'd like, we could also revisit the layout and see if any small adjustments might improve it further. That might be helpful, actually. Sure. We can definitely do that. Were there any other things you were comparing besides layout? Mostly pricing and materials. Right, that's usually the biggest difference between cabinet companies. Yeah. Just to recap, the proposal we sent includes solid plywood cabinet boxes, soft clothes hinges and soft clothes drawer slides. Okay. Some companies lower the cost by using particle board interiors, which are cheaper, but not as durable over time. Yeah, I noticed one quote mentioned particle board. Right, and that might be why their price looks lower. That actually makes sense. Especially in kitchens where humidity and moisture can affect the cabinets over time. Yeah, that's something I was thinking about. Exactly. Another thing I wanted to ask, did the other quotes include installation? One did, the other one didn't. Okay, that can also make the pricing look different. Yeah, the quotes are a little confusing honestly. Yeah, that happens quite often. If you like, we could go through the other quote together and compare it line by line. That might actually help a lot. Yeah, I'm happy to do that. Sometimes there are small details in the materials or hardware that aren't obvious at first. Yeah, I'd appreciate that. Perfect. If you can email me the other quote, I can review it and we can walk through it together. Sure, I can send that later today. That'll be great. And if we find ways to improve the design or adjust pricing options, we can discuss those too. Sounds good. All right, David, I appreciate you taking the time to speak with me today. No problem. Once you send a quote, I'll review it and we can set up a quick call to go through everything. Okay, I'll send it over. Perfect. Thanks again, David. Talk soon."
+}

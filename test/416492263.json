@@ -1,0 +1,53 @@
+{
+  "summary": "This transcript captures a voicemail left by a customer (Dominique from CB Station) regarding an order ending in 8115/81165 for back-ordered green weekenders. The customer informed that the card on file was declined and the order is ready for production, requesting a callback before 4PM EST to avoid order cancellation. There was no live agent interaction \u2014 the call went to voicemail.",
+  "sentiment": "neutral",
+  "sentiment_score": 0.3,
+  "call_score": 2,
+  "call_outcome": "follow_up_required",
+  "agent_performance": {
+    "empathy": 1,
+    "communication_clarity": 1,
+    "problem_resolution": 1,
+    "professionalism": 1,
+    "product_knowledge": 1
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "neutral",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Call back Dominique at CB Station at 86696058652 before 4PM EST today",
+    "Resolve the declined payment card for order ending in 8115/81165",
+    "Confirm order status for back-ordered green weekenders to prevent cancellation",
+    "Update payment information on file to allow production to proceed"
+  ],
+  "keywords": [
+    "voicemail",
+    "declined card",
+    "back-ordered",
+    "green weekenders",
+    "order cancellation"
+  ],
+  "topics_discussed": [
+    "Payment card decline",
+    "Back-ordered product ready for production",
+    "Order cancellation deadline",
+    "Callback request"
+  ],
+  "flags": {
+    "escalation_risk": true,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": true
+  },
+  "coaching_notes": "There was no live agent on this call as it went to voicemail, so agent performance cannot be meaningfully evaluated. The team should ensure voicemail messages from customers are monitored and acted upon urgently, especially when time-sensitive deadlines like order cancellations are involved.",
+  "call_id": 416492263,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "outgoing",
+  "created_at": "2026-03-19T12:02:53.045-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Your call has been forwarded to voice mail. The person you're trying to reach is not available. At the tone, please record your message. When you have finished recording, you may hang up. Hi. This is Dominique calling from CB Station. I'm calling in regards to your order ending in 8115 or 81165. It's gonna be the back ordered week green weekenders. We were ready for production. However, the card on file declined. If you can give me a callback, the phone number is 86696058652. Unfortunately, if we do not hear from you before, 4PM EST today, we will have to return the inventory, back to the warehouse and cancel the order. If you can give me a callback, again, the phone number is 86696058652. Thank you. Have a great day.",
+  "transcript_formatted": "[Agent]: Your call has been forwarded to voice mail.\n[Agent]: The person you're trying to reach is not available.\n[Agent]: At the tone, please record your message. When you have finished recording, you may hang up.\n[Customer]: Hi. This is Dominique calling from CB Station. I'm calling in regards to your order ending in 8115\n[Customer]: or 81165.\n[Customer]: It's gonna be the back ordered week green weekenders.\n[Customer]: We were ready for production. However, the card on file declined. If you can give me a callback, the phone number is 86696058652.\n[Customer]: Unfortunately, if we do not hear from you before,\n[Customer]: 4PM EST today, we will have to return the inventory,\n[Customer]: back to the warehouse\n[Customer]: and cancel the order. If you can give me a callback, again, the phone number is 86696058652.\n[Customer]: Thank you. Have a great day."
+}

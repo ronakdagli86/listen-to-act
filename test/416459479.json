@@ -1,0 +1,50 @@
+{
+  "summary": "Rhonda, a representative from Portico rep group, called to provide credit card payment details for an existing customer order. She provided the full credit card information including card number, expiration date, ZIP code, and CVV for order RSAsInSam5232188. The call was resolved quickly and successfully with the payment information processed.",
+  "sentiment": "neutral",
+  "sentiment_score": 0.6,
+  "call_score": 6,
+  "call_outcome": "resolved",
+  "agent_performance": {
+    "empathy": 6,
+    "communication_clarity": 6,
+    "problem_resolution": 7,
+    "professionalism": 6,
+    "product_knowledge": 6
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Process credit card payment for order RSAsInSam5232188",
+    "Confirm payment authorization for Weasel account"
+  ],
+  "keywords": [
+    "credit card",
+    "payment",
+    "order",
+    "Portico",
+    "rep group"
+  ],
+  "topics_discussed": [
+    "Credit card payment processing",
+    "Order lookup",
+    "Customer account payment"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": true,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "The agent efficiently processed the payment request and confirmed details accurately. However, sharing full credit card details verbally including CVV raises significant PCI compliance concerns and the agent should follow secure payment protocols to avoid handling sensitive card data over the phone in an unsecured manner.",
+  "call_id": 416459479,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "incoming",
+  "created_at": "2026-03-19T09:54:21.493-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Good morning. Thank you for calling service station. This is Kiki. What can I do for you today? Hey, Kiki. How are you doing? I'm doing great. Thanks for asking. And you? Did you just get up? I don't know what time it is where you are, but No. It's almost 10:00. Oh, it is? Okay. We're we're Yeah. Nine. You're an hour ahead. Okay. Well, this is Rhonda. I am with Portico, one of the rep groups, and I have a credit card for one of my customers that I placed an order for the other day. Okay. So we can use the credit card number. Okay. Yes. And do you have what's the other number that I don't You have the PO PO? Yeah. Yeah. Yeah. Yeah. Yeah. Okay. It's actually one that I think you responded to the other day, and I've already sent in all of their stuff. So I don't know what this is about. But, the order number is RSAsInSam5232188. K. Alright. You can go ahead with the credit card number. Alright. It is 371738539338000. 371738539338000. 3. Correct. And expiration? 01/31. ZIP code for the card? 10022. Yeah. The CVV code? 1061. Okay. MX? Yes. Okay. Alright. Is that for let me see what other other would be. Oh, for Weasel. Right? Yep. That's the one. Okay. Okay. Alright. Alrighty. Thank you. I appreciate it. You're welcome. Have a great day. Thank you. You too. Bye bye. Alright. Bye.",
+  "transcript_formatted": "[Agent]: Good morning. Thank you for calling service station. This is Kiki. What can I do for you today?\n[Customer]: Hey, Kiki. How are you doing?\n[Agent]: I'm doing great. Thanks for asking. And you?\n[Customer]: Did you just get up? I don't know what time it is where you are, but No. It's almost 10:00.\n[Customer]: Oh, it is? Okay. We're we're Yeah. Nine. You're an hour ahead. Okay. Well, this is Rhonda. I am with Portico, one of the rep groups, and I have a credit card for one of my customers that I placed an order for the other day.\n[Agent]: Okay.\n[Agent]: So we can use the credit card number.\n[Agent]: Okay. Yes.\n[Agent]: And do you have what's the other number that I don't\n[Agent]: You have the PO PO?\n[Customer]: Yeah. Yeah. Yeah. Yeah. Yeah. Okay. It's actually one that I think you responded to the other day, and I've already sent in all of their stuff. So I don't know what this is about. But,\n[Customer]: the order number is RSAsInSam5232188.\n[Customer]: K.\n[Agent]: Alright. You can go ahead with the credit card number.\n[Customer]: Alright.\n[Customer]: It is\n[Customer]: 371738539338000.\n[Agent]: 371738539338000.\n[Agent]: 3.\n[Agent]: Correct.\n[Agent]: And expiration?\n[Customer]: 01/31.\n[Agent]: ZIP code for the card?\n[Customer]: 10022.\n[Agent]: Yeah. The CVV\n[Agent]: code?\n[Customer]: 1061.\n[Agent]: Okay. MX?\n[Customer]: Yes.\n[Customer]: Okay.\n[Agent]: Alright.\n[Agent]: Is that for let me see what other other would be.\n[Agent]: Oh, for Weasel. Right?\n[Customer]: Yep. That's the one. Okay. Okay. Alright. Alrighty. Thank you. I appreciate it.\n[Agent]: You're welcome. Have a great day. Thank you. You too. Bye bye. Alright. Bye."
+}

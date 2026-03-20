@@ -1,0 +1,155 @@
+{
+  "summary": "Ryan called Amanda to discuss a pricing concern on an existing kitchen cabinet quote of $11,500, which exceeded her ~$9,000 budget. They explored options like removing pull-out organizers, switching to laminate finish, and reducing custom drawers. The call ended with Ryan agreeing to revise the design and rework the numbers to bring the price closer to her budget.",
+  "sentiment": "mixed",
+  "sentiment_score": 0.55,
+  "call_score": 6,
+  "call_outcome": "follow_up_required",
+  "sales_stage_reached": "Objection Handling",
+  "agent_performance": {
+    "empathy": 7,
+    "communication_clarity": 6,
+    "problem_resolution": 6,
+    "professionalism": 7,
+    "product_knowledge": 6
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "positive",
+    "frustration_detected": true
+  },
+  "sales_questions_coverage": {
+    "Q1": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q2": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q3": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q4": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q5": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q6": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q7": {
+      "asked": true,
+      "answered": true,
+      "notes": "Agent confirmed customer's target budget was around $9,000; customer confirmed 'somewhere around there'."
+    },
+    "Q8": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q9": {
+      "asked": false,
+      "answered": true,
+      "notes": "Customer volunteered that the design looks great but the price is higher than expected."
+    },
+    "Q10": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q11": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q12": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q13": {
+      "asked": false,
+      "answered": true,
+      "notes": "Customer raised concern about pricing being higher than expected (~$11,500 vs ~$9,000 budget); agent walked through options."
+    },
+    "Q14": {
+      "asked": true,
+      "answered": true,
+      "notes": "Soft-close drawers were discussed as a cost-cutting option; customer stated she really wants soft-close drawers."
+    },
+    "Q15": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    }
+  },
+  "stage_coverage": {
+    "Discovery": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Qualification": {
+      "questions_asked": 1,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Sales": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Objection Handling": {
+      "questions_asked": 1,
+      "questions_total": 3,
+      "completed": false
+    }
+  },
+  "action_items": [
+    "Ryan to revise the cabinet design and rework the quote to bring the price closer to Amanda's ~$9,000 budget",
+    "Explore reducing the number of custom pull-out organizers and adjusting the cabinet finish to reduce cost",
+    "Ensure soft-close drawers are retained in the revised design per customer preference",
+    "Send revised quote to Amanda for review"
+  ],
+  "keywords": [
+    "pricing",
+    "budget",
+    "maple wood",
+    "soft-close drawers",
+    "pull-out organizers",
+    "laminate",
+    "thermofoil",
+    "revised design",
+    "quote",
+    "custom drawers"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": true
+  },
+  "coaching_notes": "Ryan showed good empathy by acknowledging the budget gap and offering multiple cost-saving alternatives, and successfully preserved the customer's enthusiasm for the project. However, Ryan was sometimes hesitant and uncertain in his product knowledge (e.g., 'I mean, well, it depends' on laminate durability) and should work on delivering more confident, clear answers to build customer trust and close more decisively with a firm next step such as scheduling a follow-up call to review the revised quote.",
+  "call_id": "Call 4",
+  "call_duration": 147,
+  "agent_id": null,
+  "agent_name": "Unknown",
+  "direction": "unknown",
+  "created_at": null,
+  "questions_asked_count": 2,
+  "questions_coverage_pct": 13,
+  "transcription_source": "local",
+  "transcript_raw": "Hi, Amanda. This is Ryan from From Your Kitchen Cabinets. I saw your email about the pricing and I just wanted to walk through it together. Hi, Ryan. Yeah, thanks for calling. The design looks great, but the price is definitely higher than what we expected. Right. Yeah, I understand. Let me just pull up the quote here for a second. Okay. So the current estimate is about $11,500. Yes, that's the one I saw. And your target budget was around $9,000, right? Yes, somewhere around there. Okay. So the reason it's a little higher is mostly because of the cabinet materials and some of the custom drawer options we added. Can you explain that a bit more? Yeah, sure. So the cabinets are maple wood with soft, closed hardware and we also included, I think, three pull-out organizers. Okay. Actually, let me double check that real quick. Yeah, it looks like three pull-out organizers and one spice rack. Got it. So those features do increase the price a bit. If we remove those, would the price go down a lot? It should. I mean, probably around $1,000, maybe, actually, maybe closer to $800. That still seems a bit high. Right. Yeah, I understand. Another option could be switching the cabinet finish. What do you mean by that? Well, instead of maple wood, we could use thermo foil or maybe laminate. Actually, laminate might be the more affordable option. Would that affect durability? Not really. I mean, well, it depends. Laminate is still durable, but it's not exactly the same as solid wood. Hmm. But visually, it looks very similar. Most people honestly can't tell the difference. Okay. Another option could be keeping the wood cabinets, but removing the soft, closed drawers. I really want the soft, closed drawers, though. Yeah, right. Most customers do, actually. So maybe that's not the best place to cut costs. Right. What I could do is create a revised design with fewer custom drawers and maybe a slightly different finish. Yeah, that might help. Okay, great. I'll rework the numbers and see if we can bring it closer to your budget. Sounds good.",
+  "transcript_formatted": "[Unknown]: Hi, Amanda. This is Ryan from From Your Kitchen Cabinets. I saw your email about the pricing and I just wanted to walk through it together. Hi, Ryan. Yeah, thanks for calling. The design looks great, but the price is definitely higher than what we expected. Right. Yeah, I understand. Let me just pull up the quote here for a second. Okay. So the current estimate is about $11,500. Yes, that's the one I saw. And your target budget was around $9,000, right? Yes, somewhere around there. Okay. So the reason it's a little higher is mostly because of the cabinet materials and some of the custom drawer options we added. Can you explain that a bit more? Yeah, sure. So the cabinets are maple wood with soft, closed hardware and we also included, I think, three pull-out organizers. Okay. Actually, let me double check that real quick. Yeah, it looks like three pull-out organizers and one spice rack. Got it. So those features do increase the price a bit. If we remove those, would the price go down a lot? It should. I mean, probably around $1,000, maybe, actually, maybe closer to $800. That still seems a bit high. Right. Yeah, I understand. Another option could be switching the cabinet finish. What do you mean by that? Well, instead of maple wood, we could use thermo foil or maybe laminate. Actually, laminate might be the more affordable option. Would that affect durability? Not really. I mean, well, it depends. Laminate is still durable, but it's not exactly the same as solid wood. Hmm. But visually, it looks very similar. Most people honestly can't tell the difference. Okay. Another option could be keeping the wood cabinets, but removing the soft, closed drawers. I really want the soft, closed drawers, though. Yeah, right. Most customers do, actually. So maybe that's not the best place to cut costs. Right. What I could do is create a revised design with fewer custom drawers and maybe a slightly different finish. Yeah, that might help. Okay, great. I'll rework the numbers and see if we can bring it closer to your budget. Sounds good."
+}

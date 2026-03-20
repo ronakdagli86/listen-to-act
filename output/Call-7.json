@@ -1,0 +1,154 @@
+{
+  "summary": "Kevin called frustrated about unclear installation pricing after three previous attempts to get an answer. The agent failed to de-escalate the situation, became defensive, and ultimately told the customer he was free to choose another company, resulting in the customer threatening to leave.",
+  "sentiment": "negative",
+  "sentiment_score": 0.08,
+  "call_score": 1,
+  "call_outcome": "unresolved",
+  "sales_stage_reached": "Discovery",
+  "agent_performance": {
+    "empathy": 1,
+    "communication_clarity": 2,
+    "problem_resolution": 1,
+    "professionalism": 2,
+    "product_knowledge": 3
+  },
+  "customer_sentiment": {
+    "initial": "negative",
+    "final": "negative",
+    "frustration_detected": true
+  },
+  "sales_questions_coverage": {
+    "Q1": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q2": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q3": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q4": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q5": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q6": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q7": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q8": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q9": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q10": {
+      "asked": false,
+      "answered": false,
+      "notes": "Customer mentioned competitors gave him a price immediately, implying comparison shopping, but agent did not formally ask"
+    },
+    "Q11": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q12": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q13": {
+      "asked": false,
+      "answered": false,
+      "notes": "Customer raised pricing concern but agent failed to address it constructively"
+    },
+    "Q14": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q15": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    }
+  },
+  "stage_coverage": {
+    "Discovery": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Qualification": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Sales": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Objection Handling": {
+      "questions_asked": 0,
+      "questions_total": 3,
+      "completed": false
+    }
+  },
+  "action_items": [
+    "Immediately follow up with Kevin to apologize for the poor experience and attempt to salvage the relationship",
+    "Provide a clear, itemized installation pricing breakdown to Kevin",
+    "Review proposal format to make installation pricing more transparent and easy to find",
+    "Escalate this call to a manager for review and possible customer recovery outreach"
+  ],
+  "keywords": [
+    "installation pricing",
+    "quote",
+    "transparency",
+    "competitor",
+    "customer service",
+    "frustrated",
+    "proposal",
+    "labor hours",
+    "measurements"
+  ],
+  "flags": {
+    "escalation_risk": true,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": true
+  },
+  "coaching_notes": "The agent failed entirely to de-escalate a frustrated customer, became defensive and dismissive, and ultimately told the customer to go elsewhere \u2014 a critical failure that likely lost the sale. The agent must learn to acknowledge frustration with empathy, take ownership of communication gaps, and never dismiss a customer; instead, offer immediate concrete solutions such as providing a direct installation estimate range or scheduling a call with a senior rep.",
+  "call_id": "Call-7",
+  "call_duration": 85,
+  "agent_id": null,
+  "agent_name": "Unknown",
+  "direction": "unknown",
+  "created_at": null,
+  "questions_asked_count": 0,
+  "questions_coverage_pct": 0,
+  "transcription_source": "local",
+  "transcript_raw": "Hi, Kevin. This is Brian from Premiere Kitchen Cabinets, calling about your Cabinet quote. Brian, I've called your office three times about the installation pricing. Right. Yeah, the installation details were included in the quote we sent you. No, they weren't clearly explained. It's actually listed at the bottom of the document. That's not clear at all. Well, it does say installation optional. Yeah, exactly. That doesn't tell me the price, does it? Installation depends on labor hours and the layout complexity. That still doesn't answer my question. If you look at page two, it shows the estimated range. Why the hell should I have to dig through pages just to find a price? That's just how our proposals are structured. Honestly, this feels like you're hiding the real number. We're not hiding anything. Then why can't you just tell me the installation price right now? Because it depends on final measurements. That's ridiculous. No, that's standard practice. Your competitors gave me a number immediately. Maybe they're giving you a rough guess that'll change later. At least they're transparent. We are being transparent. No, you're making this way more complicated than it needs to be. Sir, I'm trying to explain the process. Honestly, this is terrible customer service. If you feel that way, you're free to choose another company. You know what, I probably will. That's your decision.",
+  "transcript_formatted": "[Unknown]: Hi, Kevin. This is Brian from Premiere Kitchen Cabinets, calling about your Cabinet quote. Brian, I've called your office three times about the installation pricing. Right. Yeah, the installation details were included in the quote we sent you. No, they weren't clearly explained. It's actually listed at the bottom of the document. That's not clear at all. Well, it does say installation optional. Yeah, exactly. That doesn't tell me the price, does it? Installation depends on labor hours and the layout complexity. That still doesn't answer my question. If you look at page two, it shows the estimated range. Why the hell should I have to dig through pages just to find a price? That's just how our proposals are structured. Honestly, this feels like you're hiding the real number. We're not hiding anything. Then why can't you just tell me the installation price right now? Because it depends on final measurements. That's ridiculous. No, that's standard practice. Your competitors gave me a number immediately. Maybe they're giving you a rough guess that'll change later. At least they're transparent. We are being transparent. No, you're making this way more complicated than it needs to be. Sir, I'm trying to explain the process. Honestly, this is terrible customer service. If you feel that way, you're free to choose another company. You know what, I probably will. That's your decision."
+}

@@ -1,0 +1,51 @@
+{
+  "summary": "A caller named Nicole from TV Station called back in response to a missed call, which appeared to be regarding a customer service representative job opening. The agent Stella was unclear and struggled to communicate effectively, ultimately directing Nicole to check the website for the position. The call ended without a clear resolution or next steps provided.",
+  "sentiment": "neutral",
+  "sentiment_score": 0.3,
+  "call_score": 3,
+  "call_outcome": "unresolved",
+  "agent_performance": {
+    "empathy": 3,
+    "communication_clarity": 2,
+    "problem_resolution": 3,
+    "professionalism": 4,
+    "product_knowledge": 3
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "neutral",
+    "frustration_detected": true
+  },
+  "action_items": [
+    "Follow up with Nicole from TV Station regarding the customer service representative open position",
+    "Provide a direct link or contact for job applications rather than a vague website redirect",
+    "Clarify internal process for returning calls related to job inquiries"
+  ],
+  "keywords": [
+    "Nicole",
+    "TV Station",
+    "customer service representative",
+    "open position",
+    "website"
+  ],
+  "topics_discussed": [
+    "Job inquiry callback",
+    "Customer service representative position",
+    "Website redirect for job application"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "The agent was polite but struggled significantly with communication clarity, frequently asking the caller to repeat themselves and stumbling over sentences, which created a poor experience. Stella should work on active listening, clear articulation, and providing more helpful and specific guidance rather than a vague website redirect.",
+  "call_id": 416492928,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "outgoing",
+  "created_at": "2026-03-19T12:05:15.612-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Please hold while I try to connect you. Hi. This is Stella. How may I help you? Hi. Good afternoon. This is Nicole calling from TV station. I'm just returning a call from this number. Okay. Maybe I was just reaching out for the open position. I'm sorry. This is for this is for a can you please repeat? Sorry. Sorry, ma'am? May I know how can I help you? Once again, this is Nicole calling from Tibia Station. Yeah. I was reaching you out for the customer service representative position. You may check our website for our customer service representative.",
+  "transcript_formatted": "[Agent]: Please hold while I try to connect you.\n[Agent]: Hi. This is Stella. How may I help you?\n[Agent]: Hi. Good afternoon. This is Nicole calling from TV station. I'm just returning a call from this number.\n[Agent]: Okay. Maybe I was just reaching out for the open position.\n[Agent]: I'm sorry. This is for\n[Agent]: this is for a\n[Agent]: can you please repeat? Sorry.\n[Agent]: Sorry, ma'am?\n[Agent]: May I know how can I help you?\n[Agent]: Once again, this is Nicole calling from Tibia Station.\n[Agent]: Yeah. I was reaching you out for the customer service representative position.\n[Agent]: You may check our website\n[Agent]: for our customer\n[Agent]: service representative."
+}

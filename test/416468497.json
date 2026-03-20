@@ -1,0 +1,50 @@
+{
+  "summary": "A customer named Kiki from a service station called back in response to a missed call from the agent's number. No agent was available to answer, so Kiki left a voicemail with contact details including a phone number and email address. No interaction took place between agent and customer.",
+  "sentiment": "neutral",
+  "sentiment_score": 0.5,
+  "call_score": 1,
+  "call_outcome": "follow_up_required",
+  "agent_performance": {
+    "empathy": 1,
+    "communication_clarity": 1,
+    "problem_resolution": 1,
+    "professionalism": 1,
+    "product_knowledge": 1
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "neutral",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Call Kiki back at (866) 960-5865",
+    "Alternatively, send an email to cs@cbstation.com",
+    "Identify which team member placed the original missed call to Kiki's service station"
+  ],
+  "keywords": [
+    "missed call",
+    "callback",
+    "service station",
+    "voicemail",
+    "contact details"
+  ],
+  "topics_discussed": [
+    "Missed call follow-up",
+    "Customer contact information provided"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "No agent interaction occurred as the call went to voicemail; the team should ensure adequate staffing or call routing to avoid missing inbound callbacks. Prompt follow-up with Kiki is essential to avoid a negative customer experience.",
+  "call_id": 416468497,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "outgoing",
+  "created_at": "2026-03-19T10:31:47.281-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "No one is available to answer your call at this time. Please leave a message after the tone. When you've finished recording, you may hang up or press one for more options. Good morning. This is Kiki calling from service station. This is in response to a missed call from this number. Kindly call us on (866) 960-5865, or you could send us an email. And the email address is cs@cbstation.com. Thank you, and have a great day.",
+  "transcript_formatted": "[Agent]: No one is available to answer your call at this time. Please leave a message after the tone. When you've finished recording, you may hang up or press one for more options.\n[Customer]: Good morning. This is Kiki calling from service station.\n[Customer]: This is in response to a missed call from this number.\n[Customer]: Kindly call us on (866) 960-5865,\n[Customer]: or you could send us an email. And the email address is cs@cbstation.com.\n[Customer]: Thank you, and have a great day."
+}

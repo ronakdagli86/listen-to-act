@@ -1,0 +1,50 @@
+{
+  "summary": "This was a voicemail exchange where the customer, Avery from CV Station, left a message for agent Lisa after missing her earlier call. Avery requested a callback or email at their convenience. No actual live conversation took place and no issues were discussed or resolved.",
+  "sentiment": "neutral",
+  "sentiment_score": 0.5,
+  "call_score": 3,
+  "call_outcome": "follow_up_required",
+  "agent_performance": {
+    "empathy": 5,
+    "communication_clarity": 5,
+    "problem_resolution": 1,
+    "professionalism": 6,
+    "product_knowledge": 1
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "neutral",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Lisa should return Avery's call at the number provided",
+    "Lisa may alternatively follow up via email as suggested by Avery",
+    "Log the missed call and schedule a timely callback"
+  ],
+  "keywords": [
+    "voicemail",
+    "callback",
+    "missed call",
+    "CV Station",
+    "email"
+  ],
+  "topics_discussed": [
+    "Missed call follow-up",
+    "Callback request"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "No live interaction occurred, so agent performance cannot be meaningfully evaluated; Lisa should ensure prompt follow-up to avoid losing engagement with the customer. Going forward, the team should monitor missed calls and implement a timely callback protocol to prevent opportunities from being missed.",
+  "call_id": 416501993,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "outgoing",
+  "created_at": "2026-03-19T12:38:53.691-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Hi. This is Lisa. You've reached (954) 770-2796. I'm unable to take your call right now, but please leave your name, number, and a brief message, and I'll call you back as soon as I can. Hey, Lisa. This is Avery with CV Station. Sorry I missed your call earlier. I was in a meeting. Whenever you get the chance, you're more than welcome to give me a callback at this number, or you can send me an email, whatever works best for you. Have a great day.",
+  "transcript_formatted": "[Agent]: Hi. This is Lisa. You've reached (954)\n[Agent]: 770-2796.\n[Agent]: I'm unable to take your call right now, but please leave your name, number, and a brief message, and I'll call you back as soon as I can.\n[Customer]: Hey, Lisa. This is Avery with CV Station. Sorry I missed your call earlier. I was in a meeting.\n[Customer]: Whenever you get the chance, you're more than welcome to give me a callback at this number, or you can send me an email, whatever works best for you. Have a great day."
+}

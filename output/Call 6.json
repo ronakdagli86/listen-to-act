@@ -1,0 +1,154 @@
+{
+  "summary": "Karen called upset about a delayed cabinet shipment that was supposed to arrive the previous Friday with no prior notification. Christopher investigated the issue, discovered a logistics delay, and found the cabinets had already left the warehouse with an estimated Wednesday delivery. Christopher apologized, promised to escalate with the logistics manager and attempt to expedite delivery, and committed to providing direct updates.",
+  "sentiment": "negative",
+  "sentiment_score": 0.25,
+  "call_score": 4,
+  "call_outcome": "follow_up_required",
+  "sales_stage_reached": "Discovery",
+  "agent_performance": {
+    "empathy": 8,
+    "communication_clarity": 7,
+    "problem_resolution": 5,
+    "professionalism": 8,
+    "product_knowledge": 5
+  },
+  "customer_sentiment": {
+    "initial": "negative",
+    "final": "negative",
+    "frustration_detected": true
+  },
+  "sales_questions_coverage": {
+    "Q1": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q2": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q3": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q4": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q5": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q6": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q7": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q8": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q9": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q10": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q11": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q12": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q13": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q14": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    },
+    "Q15": {
+      "asked": false,
+      "answered": false,
+      "notes": ""
+    }
+  },
+  "stage_coverage": {
+    "Discovery": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Qualification": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Sales": {
+      "questions_asked": 0,
+      "questions_total": 4,
+      "completed": false
+    },
+    "Objection Handling": {
+      "questions_asked": 0,
+      "questions_total": 3,
+      "completed": false
+    }
+  },
+  "action_items": [
+    "Christopher to escalate shipment with logistics manager immediately",
+    "Christopher to contact delivery company to attempt expedited delivery by Wednesday",
+    "Christopher to provide direct updates to Karen on delivery status",
+    "Review internal notification process to prevent future delays going uncommunicated to customers",
+    "Address Karen's concern about contractor extra charges potentially caused by the delay"
+  ],
+  "keywords": [
+    "delayed shipment",
+    "logistics issue",
+    "contractor",
+    "kitchen renovation",
+    "Wednesday delivery",
+    "expedite",
+    "distribution center",
+    "frustrated customer"
+  ],
+  "flags": {
+    "escalation_risk": true,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": true
+  },
+  "coaching_notes": "Christopher demonstrated strong empathy and professionalism by consistently validating Karen's frustration and taking immediate ownership of the issue. However, he should have offered a more concrete resolution such as compensation for the delay or a firm commitment with a specific callback time, and he missed the opportunity to fully de-escalate the customer before ending the call.",
+  "call_id": "Call 6",
+  "call_duration": 112,
+  "agent_id": null,
+  "agent_name": "Unknown",
+  "direction": "unknown",
+  "created_at": null,
+  "questions_asked_count": 0,
+  "questions_coverage_pct": 0,
+  "transcription_source": "local",
+  "transcript_raw": "Hi, Karen. This is Christopher from Premier Kitchen Cabinets calling about your order. Christopher, I'm honestly really upset right now. Oh, I'm really sorry to hear that. What seems to be the issue? My cabinets were supposed to arrive last Friday, and nobody even told me they were delayed. Yeah, I completely understand why that would be frustrating. My contractor is literally waiting, and my entire kitchen renovation is stuck. I totally understand that must be very stressful. It really is. Let me just pull up your order so I can see what happened. Okay. Hmm, okay, I see the order here. It looks like this shipment was delayed at the distribution center due to a logistics issue. Then why wasn't I told about it? Yeah, that's a fair question. You absolutely should have been notified. Exactly. I completely agree with you. My contractor is charging me extra for delays. Oh, wow. Yeah, that can definitely out up. What I'm going to do is escalate this immediately with our logistics manager. I really need these cabinets this week. Let me check the updated shipping schedule just a second. Okay. All right, it looks like the cabinets have actually already left the warehouse. So when will they arrive? The current estimate is Wednesday. That's still later than promised. I understand, and I'm really sorry about that. I'll personally contact the delivery company and see if we can expedite the shipment. I'd appreciate that. And I'll make sure you get updates directly from me so you're not left wondering. Thank you. Again, Karen, I sincerely apologize for the inconvenience.",
+  "transcript_formatted": "[Unknown]: Hi, Karen. This is Christopher from Premier Kitchen Cabinets calling about your order. Christopher, I'm honestly really upset right now. Oh, I'm really sorry to hear that. What seems to be the issue? My cabinets were supposed to arrive last Friday, and nobody even told me they were delayed. Yeah, I completely understand why that would be frustrating. My contractor is literally waiting, and my entire kitchen renovation is stuck. I totally understand that must be very stressful. It really is. Let me just pull up your order so I can see what happened. Okay. Hmm, okay, I see the order here. It looks like this shipment was delayed at the distribution center due to a logistics issue. Then why wasn't I told about it? Yeah, that's a fair question. You absolutely should have been notified. Exactly. I completely agree with you. My contractor is charging me extra for delays. Oh, wow. Yeah, that can definitely out up. What I'm going to do is escalate this immediately with our logistics manager. I really need these cabinets this week. Let me check the updated shipping schedule just a second. Okay. All right, it looks like the cabinets have actually already left the warehouse. So when will they arrive? The current estimate is Wednesday. That's still later than promised. I understand, and I'm really sorry about that. I'll personally contact the delivery company and see if we can expedite the shipment. I'd appreciate that. And I'll make sure you get updates directly from me so you're not left wondering. Thank you. Again, Karen, I sincerely apologize for the inconvenience."
+}

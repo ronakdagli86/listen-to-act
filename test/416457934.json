@@ -1,0 +1,54 @@
+{
+  "summary": "Liz from Champaign Graphics called to inquire about the status of multiple orders, including a makeup bag order where she only received 11 of 30 units. The agent confirmed the remaining items had shipped the previous day, provided a tracking number, clarified shipping charges across three separate orders, and agreed to send three invoices to the customer's email so she could charge her client accordingly.",
+  "sentiment": "positive",
+  "sentiment_score": 0.72,
+  "call_score": 7,
+  "call_outcome": "resolved",
+  "agent_performance": {
+    "empathy": 6,
+    "communication_clarity": 6,
+    "problem_resolution": 8,
+    "professionalism": 7,
+    "product_knowledge": 8
+  },
+  "customer_sentiment": {
+    "initial": "neutral",
+    "final": "positive",
+    "frustration_detected": false
+  },
+  "action_items": [
+    "Send three invoices to cginfo@champagnegraphics.com covering orders 83495, 82597, and 83887",
+    "Confirm correct shipping charge discrepancy on order 82597 (agent quoted $14.03, customer has $13.23 on file)",
+    "Ensure tracking number provided is accurate for the shipped order under invoice 170446"
+  ],
+  "keywords": [
+    "invoices",
+    "shipping charges",
+    "tracking number",
+    "makeup bag",
+    "medium classic tote",
+    "order status"
+  ],
+  "topics_discussed": [
+    "Order status and shipment confirmation",
+    "Tracking number provision",
+    "Shipping and handling charges",
+    "Invoice requests for multiple orders",
+    "Partial order fulfillment"
+  ],
+  "flags": {
+    "escalation_risk": false,
+    "compliance_concern": false,
+    "upsell_opportunity": false,
+    "churn_risk": false
+  },
+  "coaching_notes": "Nica handled multiple order inquiries efficiently and resolved the customer's questions with good product knowledge. She should work on communication clarity \u2014 the tracking number dictation was disjointed and the abrupt near-ending of the call before the customer finished speaking should be avoided.",
+  "call_id": 416457934,
+  "call_duration": null,
+  "agent_id": null,
+  "direction": "incoming",
+  "created_at": "2026-03-19T09:46:43.558-04:00",
+  "transcription_source": "deepgram",
+  "transcript_raw": "Hi. Thank you for calling City Station. My name is Nica. How can I help you? Hi. This is Liz from Champaign Graphics. I have a question. I called up and checked on this order, but I don't know about there's two portions of it. So, I can give you the order number. It's 83495. Okay. Let me check. K. Just one moment. Are you asking about the invoice? It's for the makeup bag. I believe I called and I asked about the medium classic tote, and I was told that they are gonna be shipped out any day now, because you guys received stock. But I wasn't sure about the makeup bag because I only received 10, and I ordered 30. 11. Sorry. 11. Okay. For this invoice, 170446, we will send you we will ship out 30 for the six eight zero six for the medium classic tote. And for the six eight zero eight for the makeup pad, we will ship out 19. 19. Okay. Yeah. And when are those getting shipped out together? Yes. Mhmm. It is. Actually, we shipped this out yesterday. So do you have the tracking number? I can provide you the tracking number now. Yes, please. Hold on one second. Let me write it down. Hold on. 516 yeah. Okay. 516. 846846. 4, 476476. 44447. 447. Okay. Alright. And I believe that was my only question. Okay. No worries. Do I have another shipping? Have a great day. Do I would I get charged another shipping and handling besides the 54 that I already got charged or already have on my order? This is another one, which is $30 and 35. Okay. Could you send me the invoice, the complete the two I guess, it would be two different invoices because, I received 11, and then I'm gonna receive the rest of the order. Is there two invoices for that? Mhmm. Yes. Could you please send those to me so I can charge a customer accordingly? And then the Okay. I have I have another one, but I believe the shipping should be the same. It just got shipped down. I just got a notification for it. Let me see what's the name of it. CB Station. It was 82597. 82597. Let me check. For item 5018 for 10 units? Yes. And they're navy? Yeah. Yes. That's it. And the shipping for this is $14.03. Okay. I don't know if that's the same. Let me see. How do I check my invoice? It's not that one. It's not that one. This one. Yes. And how much is the shipping for that one? $14.03. Okay. Yeah. See, mine says $13.23. Okay. Could you send me that invoice as well, please? Uh-huh. Sure. What's the email address? It's c g, cginksales@gmail.com or cginfo@champagnegraphics.com. I'm not sure which one you have on file. Got it. And then Yeah. The c g info. Yeah. Okay. And then the gray ones, 83887, it says the shipping was $37.11. Is that correct? Let me check. One second. For six two two eight and six two two nine? Uh-huh. Yes. Yeah. The shipping is $16.32. How much? 16 and 32. $16.32? Okay. Could you send me that as well? Okay. And then I have I have to okay. And then there's a tariff. Okay. Alright. That will be it. Thank you so much. I'll look forward to those You're most welcome. Invoices so I can invoice the customer. Thank you. Yes. I will send you three invoices. Okay? Okay. Perfect. Thank you. You're welcome. Thank you. Have a great day. You too. Bye. Bye bye. Bye bye.",
+  "transcript_formatted": "[Agent]: Hi. Thank you for calling City Station. My name is Nica. How can I help you?\n[Agent]: Hi. This is Liz from Champaign Graphics. I have a question.\n[Customer]: I called up and checked on this order,\n[Customer]: but I don't know about there's two portions of it. So, I can give you the order number. It's 83495.\n[Agent]: Okay. Let me check.\n[Agent]: K. Just one moment.\n[Agent]: Are you asking about the invoice?\n[Customer]: It's for the makeup bag. I believe I called and I asked about the medium classic tote, and I was told\n[Customer]: that they are gonna be shipped out any day now,\n[Customer]: because you guys received stock. But I wasn't sure about the makeup bag because I only received 10, and I ordered 30.\n[Customer]: 11. Sorry. 11.\n[Agent]: Okay. For this invoice,\n[Agent]: 170446,\n[Agent]: we will send you we will ship out\n[Agent]: 30 for the six eight zero six for the medium classic tote.\n[Agent]: And for the six eight zero eight for the makeup pad, we will ship out 19.\n[Customer]: 19. Okay.\n[Customer]: Yeah. And when are those getting shipped out together?\n[Agent]: Yes.\n[Agent]: Mhmm. It is.\n[Agent]: Actually, we shipped this out yesterday.\n[Agent]: So\n[Agent]: do you have the tracking number? I can provide you the tracking number now.\n[Customer]: Yes, please.\n[Customer]: Hold on one second. Let me write it down. Hold on. 516\n[Agent]: yeah.\n[Customer]: Okay. 516.\n[Agent]: 846846.\n[Agent]: 4,\n[Agent]: 476476.\n[Agent]: 44447.\n[Customer]: 447.\n[Customer]: Okay. Alright. And I believe\n[Customer]: that was my only question.\n[Agent]: Okay. No worries. Do I have another shipping? Have a great day.\n[Customer]: Do I would I get charged another shipping and handling\n[Customer]: besides the 54 that I already got charged\n[Customer]: or already have on my order? This is another one,\n[Agent]: which is $30 and 35.\n[Customer]: Okay. Could you send\n[Customer]: me the invoice,\n[Customer]: the complete the two I guess, it would be two different invoices because, I received 11, and then I'm gonna receive the rest of the order.\n[Customer]: Is there two invoices for that? Mhmm.\n[Customer]: Yes. Could you please send those to me so I can charge a customer accordingly?\n[Customer]: And then the\n[Customer]: Okay. I have I have another one,\n[Customer]: but I believe the shipping should be the same.\n[Customer]: It just got shipped down. I just got a notification\n[Customer]: for it.\n[Customer]: Let me see what's the name of it.\n[Customer]: CB Station.\n[Customer]: It was 82597.\n[Agent]: 82597.\n[Agent]: Let me check.\n[Agent]: For item 5018\n[Agent]: for 10 units?\n[Customer]: Yes. And they're navy?\n[Agent]: Yeah.\n[Customer]: Yes. That's it.\n[Customer]: And\n[Agent]: the shipping for this is $14.03.\n[Customer]: Okay.\n[Customer]: I don't know if that's the same. Let me see.\n[Customer]: How do I check my\n[Customer]: invoice?\n[Customer]: It's\n[Customer]: not that one.\n[Customer]: It's not that one.\n[Customer]: This one. Yes.\n[Customer]: And how much is the shipping for that one?\n[Agent]: $14.03.\n[Customer]: Okay. Yeah. See, mine says $13.23.\n[Customer]: Okay.\n[Customer]: Could you send me that invoice as well, please?\n[Agent]: Uh-huh. Sure.\n[Agent]: What's the email address?\n[Customer]: It's c g,\n[Customer]: cginksales@gmail.com\n[Customer]: or cginfo@champagnegraphics.com.\n[Customer]: I'm not sure which one you have on file. Got it.\n[Agent]: And then Yeah. The c g info. Yeah.\n[Customer]: Okay. And then the gray ones, 83887,\n[Customer]: it says the shipping was $37.11.\n[Customer]: Is that correct?\n[Agent]: Let me check.\n[Customer]: One second.\n[Agent]: For\n[Agent]: six two two eight and six two two nine?\n[Customer]: Uh-huh. Yes.\n[Agent]: Yeah. The shipping is $16.32.\n[Customer]: How much?\n[Agent]: 16 and 32.\n[Customer]: $16.32?\n[Customer]: Okay. Could you send me that as well?\n[Customer]: Okay. And then I have I have to okay. And then there's a tariff. Okay.\n[Customer]: Alright. That will be it. Thank you so much. I'll look forward to those You're most welcome. Invoices so I can\n[Agent]: invoice the customer. Thank you. Yes. I will send you three invoices.\n[Agent]: Okay?\n[Agent]: Okay. Perfect.\n[Agent]: Thank you. You're welcome. Thank you. Have a great day.\n[Agent]: You too. Bye. Bye bye.\n[Agent]: Bye bye."
+}
